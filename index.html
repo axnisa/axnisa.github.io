@@ -1,13 +1,184 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hello World</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio [Nama Anda]</title>
+    
+    <style>
+        /* Pengaturan Dasar & Font */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f0f2f5; /* Warna latar belakang abu-abu muda */
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Kontainer Utama untuk Konten */
+        .container {
+            max-width: 900px; /* Lebar maksimum konten */
+            margin: 40px auto; /* Tengah secara horizontal, dengan jarak atas/bawah */
+            padding: 30px;
+            background-color: #ffffff; /* Latar belakang putih untuk konten */
+            border-radius: 10px; /* Sudut membulat */
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08); /* Bayangan halus */
+        }
+
+        /* Header (Judul) */
+        header {
+            text-align: center;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #eee;
+        }
+
+        header h1 {
+            color: #2c3e50;
+            margin-bottom: 5px;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #7f8c8d; /* Abu-abu deskriptif */
+        }
+
+        /* Konten Utama (Main) */
+        main {
+            padding-top: 30px;
+        }
+
+        /* Setiap Bagian (Tentang, Proyek, Kontak) */
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section h2 {
+            color: #34495e; /* Biru tua */
+            margin-bottom: 15px;
+            border-bottom: 1px solid #ecf0f1;
+            padding-bottom: 5px;
+        }
+
+        /* Daftar Proyek */
+        .project-list {
+            list-style: none; /* Menghilangkan bullets */
+            padding-left: 0;
+        }
+
+        .project-list li {
+            margin-bottom: 15px;
+            background: #fafafa;
+            padding: 15px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+        }
+
+        .project-list a {
+            text-decoration: none;
+            color: #2980b9; /* Biru tautan */
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .project-list a:hover {
+            text-decoration: underline;
+        }
+
+        .project-list p {
+            margin-top: 5px;
+            color: #555;
+        }
+
+        /* Tautan Kontak */
+        .contact-links a {
+            display: inline-block;
+            margin-right: 15px;
+            text-decoration: none;
+            color: #3498db; /* Biru cerah */
+            font-size: 1.1rem;
+        }
+
+        .contact-links a:hover {
+            color: #2980b9;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #eee;
+            font-size: 0.9rem;
+            color: #95a5a6; /* Abu-abu pudar */
+        }
+        
+        /* Pengaturan Responsif untuk layar kecil */
+        @media (max-width: 600px) {
+            .container {
+                margin: 20px;
+                padding: 20px;
+            }
+
+            header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>[Nama Lengkap Anda]</h1>
+            <p>[Pekerjaan / Jurusan Anda, misal: Mahasiswa Teknik Informatika]</p>
+        </header>
+
+        <main>
+            <section class="section">
+                <h2>👋 Tentang Saya</h2>
+                <p>
+                    Tulis deskripsi singkat tentang diri Anda di sini. Jelaskan minat Anda,
+                    teknologi yang Anda kuasai, atau tujuan karir Anda. Buat semenarik mungkin!
+                </p>
+            </section>
+
+            <section class="section">
+                <h2>🚀 Proyek Saya</h2>
+                <ul class="project-list">
+                    <li>
+                        <a href="https://github.com/ibpsa/project1" target="_blank">Nama Proyek 1</a>
+                        <p>Deskripsi singkat tentang proyek ini dan teknologi apa yang digunakan.</p>
+                    </li>
+                    <li>
+                        <a href="https://github.com/orgs/readthedocs/projects" target="_blank">Nama Proyek 2</a>
+                        <p>Deskripsi singkat tentang proyek lain yang Anda banggakan.</p>
+                    </li>
+                    <li>
+                        <a href="https://github.com/github/docs/projects" target="_blank">Nama Proyek 3</a>
+                        <p>Bisa juga proyek tugas kuliah, aplikasi web, atau apa pun.</p>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="section">
+                <h2>📬 Hubungi Saya</h2>
+                <p>Anda bisa menemukan saya di platform berikut:</p>
+                <div class="contact-links">
+                    <a href="https://github.com/ldclabs/anda" target="_blank">GitHub</a>
+                    <a href="https://www.linkedin.com/company/andainc" target="_blank">LinkedIn</a>
+                    <a href="mailto:[Email Anda]" target="_blank">Email</a>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 [Nama Anda]. Dibuat dengan ❤️ dan GitHub Pages.</p>
+        </footer>
+
+    </div>
+
+</body>
 </html>
